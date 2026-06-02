@@ -1,0 +1,11 @@
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\bin\Debug\TugasDPKProjekJajan.exe.config
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\bin\Debug\TugasDPKProjekJajan.exe
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\bin\Debug\TugasDPKProjekJajan.pdb
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\obj\Debug\TugasDPKProjekJajan.csproj.AssemblyReference.cache
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\obj\Debug\TugasDPKProjekJajan.Form1.resources
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\obj\Debug\TugasDPKProjekJajan.Properties.Resources.resources
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\obj\Debug\TugasDPKProjekJajan.csproj.GenerateResource.cache
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\obj\Debug\TugasDPKProjekJajan.csproj.CoreCompileInputs.cache
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\obj\Debug\TugasDPKProjekJajan.exe
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\obj\Debug\TugasDPKProjekJajan.pdb
+C:\Sekolah\rizal\TugasDPKProjekJajan\TugasDPKProjekJajan\obj\Debug\TugasDPKProjekJajan.Form2.resources
